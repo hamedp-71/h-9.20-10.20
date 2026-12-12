@@ -172,6 +172,126 @@ proxies:
       mode: auto
     client-fingerprint: chrome
 
+  - name: Hamedvpns-5
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: my.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: my.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-6
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: repost.uz
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: repost.uz
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-7
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: my.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: my.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-8
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: repost.uz
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: repost.uz
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-ipv6-3
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: my.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: my.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
+  - name: Hamedvpns-ipv6-4
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: ee485c1e-66c2-4fbd-baa8-893d2fc3ee58
+    packet-encoding: xudp
+    tls: true
+    servername: repost.uz
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: repost.uz
+      mode: auto
+    client-fingerprint: chrome
+
 proxy-groups:
   - name: "🌐 گلوبال"
     url: "https://www.gstatic.com/generate_204"
@@ -187,8 +307,14 @@ proxy-groups:
       - Hamedvpns-2
       - Hamedvpns-3
       - Hamedvpns-4
+      - Hamedvpns-5
+      - Hamedvpns-6
+      - Hamedvpns-7
+      - Hamedvpns-8
       - Hamedvpns-ipv6-1
       - Hamedvpns-ipv6-2
+      - Hamedvpns-ipv6-3
+      - Hamedvpns-ipv6-4
 
   - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
@@ -197,8 +323,14 @@ proxy-groups:
       - Hamedvpns-2
       - Hamedvpns-3
       - Hamedvpns-4
+      - Hamedvpns-5
+      - Hamedvpns-6
+      - Hamedvpns-7
+      - Hamedvpns-8
       - Hamedvpns-ipv6-1
       - Hamedvpns-ipv6-2
+      - Hamedvpns-ipv6-3
+      - Hamedvpns-ipv6-4
 
 rule-providers:
   ir:

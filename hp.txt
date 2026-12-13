@@ -294,43 +294,20 @@ proxies:
 
 proxy-groups:
   - name: "🌐 گلوبال"
+    type: select
+    include-all: true
+    proxies:
+      - "🚀 انتخاب خودکار (بهترین)"
+
+  - name: "🚀 انتخاب خودکار (بهترین)"
+    type: url-test
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     timeout: 5000
     max-failed-times: 2
     tolerance: 50
-    lazy: false
-    type: select
-    proxies:
-      - "🚀 انتخاب خودکار (بهترین)"
-      - Hamedvpns-1
-      - Hamedvpns-2
-      - Hamedvpns-3
-      - Hamedvpns-4
-      - Hamedvpns-5
-      - Hamedvpns-6
-      - Hamedvpns-7
-      - Hamedvpns-8
-      - Hamedvpns-ipv6-1
-      - Hamedvpns-ipv6-2
-      - Hamedvpns-ipv6-3
-      - Hamedvpns-ipv6-4
-
-  - name: "🚀 انتخاب خودکار (بهترین)"
-    type: url-test
-    proxies:
-      - Hamedvpns-1
-      - Hamedvpns-2
-      - Hamedvpns-3
-      - Hamedvpns-4
-      - Hamedvpns-5
-      - Hamedvpns-6
-      - Hamedvpns-7
-      - Hamedvpns-8
-      - Hamedvpns-ipv6-1
-      - Hamedvpns-ipv6-2
-      - Hamedvpns-ipv6-3
-      - Hamedvpns-ipv6-4
+    lazy: true
+    include-all: true
 
 rule-providers:
   ir:
